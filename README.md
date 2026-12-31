@@ -1,26 +1,26 @@
-# Pien 2.3 試玩版
+# Pien 2.4 試玩版
 
-[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.3.0-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.3.0-preview.1/Pien.apk)
+[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.4.0-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.4.0-preview.1/Pien.apk)
 
-電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.2 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
+電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.3 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
 
 網頁與下載版各自保存進度。公開網站沒有架設多人排行榜，個人資料與進度預設保留在本機。
 
 ## 開始跟練
 
-在選曲畫面點「跟練設定」，先挑能自然呼吸、能完全放鬆的秒數。全曲預設三段。入門沿用 2.2 版地獄的動作譜，歌名旁會顯示這次的提示數。若覺得太快，可以只跟第一段或前兩段，之後的音樂繼續播放。開始後不用按鍵，跟著中央提示往內、往上輕提，藍色時完全放鬆。橘色快提要輕提即放，紫色穩提與綠色耐力拍依畫面倒數。不要憋氣、夾臀，也不要在排尿時練習。疼痛、排尿困難或無法放鬆時先停止，請專業人員評估。
+入門保留 2.3 版的 30 個動作，所有難度都用原曲長度和原速。全曲分三段，每段安排 10 次收縮。選曲時顯示的動作數包含同一次收縮中調整力道的提示。可以在「跟練設定」改成只跟一段或兩段，之後只聽音樂。
 
-配樂密集的音符用來計分和帶動舞台。全曲只播一次，提示分三段連續進行。原曲能量最高的 10 秒以金色標示。每個動作後的放鬆時間不短於該次動作，最快的連拍間只留半秒。還沒完全放鬆就跳過下一拍，不扣分。暫停後會略過中斷的動作，不用補做。
+按下開始後不用再點按。快提是輕提即放，穩提和耐力拍依畫面倒數。從簡單級開始，色帶會預告同一組動作的順序，較寬的格子表示要維持久一點。看到「↑ 再提」時稍微加力，看到「↓ 回輕」時把力道放輕，藍色「鬆」時完全放鬆。「輕提 → 再提 → 回輕」有 3 個動作，合計 1 次收縮。完全放鬆不算動作，遊戲也不會偵測你是否做完。
 
-| 難度 | 全曲三段提示 | 高潮 10 秒 | 高潮平均起拍間隔 | 積分倍率 |
+| 難度 | 全曲動作提示 | 其中調力提示 | 高潮 10 秒動作 | 積分倍率 |
 | --- | ---: | ---: | ---: | ---: |
-| 入門 | 30 次 | 7 次 | 1.57 秒 | ×1 |
-| 簡單 | 33～36 次 | 8 次 | 1.36 秒 | ×1.25 |
-| 中級 | 36～42 次 | 9 次 | 1.20 秒 | ×1.6 |
-| 困難 | 39～48 次 | 9 次 | 1.12 秒 | ×2 |
-| 地獄 | 42～54 次 | 10 次 | 1.04 秒 | ×2.5 |
+| 入門 | 30 | 0 | 7 | ×1 |
+| 簡單 | 45～51 | 15～21 | 9 | ×1.25 |
+| 中級 | 60～69 | 30～39 | 12 | ×1.6 |
+| 困難 | 75～87 | 45～57 | 15 | ×2 |
+| 地獄 | 90～108 | 60～78 | 18 | ×2.5 |
 
-平均間隔是各曲高潮第一拍到最後一拍之間的平均起拍時間差，再取 40 首的平均。中級與困難的高潮都有 9 次，困難的連拍更緊湊。動作數只代表遊戲提示，沒有研究證明這種密度能提升訓練效果。
+金色區段標出原曲能量最高的 10 秒。入門保留原來的七連拍，其餘難度在五次收縮中穿插短拍、持續拍及力道變化。每次收縮之後，放鬆時間不短於該次收縮。調力提示最快相隔 0.25 秒，這是遊戲節奏，沒有研究證明跟完所有提示更有效。保持自然呼吸，避免憋氣或夾臀，不要在排尿時練習。若來不及完全放鬆，直接跳過下一組，不扣分。疼痛、排尿困難或無法放鬆時請停止跟練，尋求專業評估。
 
 可自行縮短單次持續時間。一輪結束後，下一首先進入純欣賞，休息時一樣能累積積分。準備好再從曲庫選「恢復跟練」並套用。每個不同曲目第一次播完都會在「個人紀錄」點亮一顆星。超人挑戰以集滿 40 首為目標，沒有期限。
 
@@ -28,7 +28,7 @@
 
 遊戲內的「研究依據」列出適用族群、試驗結果、查詢方法與書目，離線也能閱讀摘要。這是針對性文獻回顧。不同訓練法之間的比較仍有限，無法據此認定單一最佳劑量。[Cochrane 2024](https://www.cochrane.org/evidence/CD009508_which-approaches-work-best-treat-involuntary-urine-leakage-women)
 
-表中秒數、次數及休息安排是遊戲示範。Pien 沒有量測身體動作，也未經臨床試驗驗證療效。練習方法可參考 [NIDDK](https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises) 與 [Wirral NHS](https://www.wchc.nhs.uk/services/pelvic-health/pelvic-floor-exercises/)。
+分段調整力道的概念參考 [NHS DynamicHealth 的升降練習](https://www.dynamichealth.nhs.uk/media/d0ajhrvr/pelvic-floor-relaxation-leaflet-v3.pdf#page=6)。該衛教建議緩慢釋放力道，沒有驗證遊戲中的動作密度或拍速。Pien 沒有量測身體動作，也未經臨床試驗驗證療效。練習方法可參考 [NIDDK](https://www.niddk.nih.gov/health-information/urologic-diseases/kegel-exercises) 與 [Wirral NHS](https://www.wchc.nhs.uk/services/pelvic-health/pelvic-floor-exercises/)。
 
 ## 音樂與畫面
 
