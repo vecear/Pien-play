@@ -1,6 +1,6 @@
 # Pien
 
-[開啟遊戲](https://vecear.github.io/Pien-play/)　·　[下載電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v1.0.0-preview.1/Pien-Windows.zip)　·　[下載 Android APK](https://github.com/vecear/Pien-play/releases/download/v1.0.0-preview.1/Pien.apk)
+[開啟遊戲](https://vecear.github.io/Pien-play/)　·　[下載電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v1.1.0-preview.1/Pien-Windows.zip)　·　[下載 Android APK](https://github.com/vecear/Pien-play/releases/download/v1.1.0-preview.1/Pien.apk)
 
 Pien 是一款可以跟著音樂練習骨盆底肌的節奏遊戲。40 首原創器樂曲都能選入門、簡單、中級、困難或地獄，共 200 份譜面。
 
@@ -8,9 +8,21 @@ Pien 是一款可以跟著音樂練習骨盆底肌的節奏遊戲。40 首原創
 
 積分依曲長、提示數和難度累計，遊戲不會偵測身體動作。紀錄預設存在目前的瀏覽器或裝置，網頁版與下載版各自保存。本站沒有提供多人排行榜伺服器。
 
+## 譜面速度與難度
+
+1.1 版把原本的中級譜面移到入門。每首歌的提示會隨難度增加，落下時間縮短，音樂速度保持不變。「連拍 2/4」代表四連拍的第二拍。簡單以上的譜面在前後半段各有一次較長的空檔，最長連拍依序為五、六、八、十拍。表中的數字是遊戲提示量，跟練時可以隔拍做，完全放鬆後再跟下一拍。跳過動作不會扣分。
+
+| 難度 | 每分鐘提示數（約） | 音符落下時間上限 | 積分倍率 |
+| --- | ---: | ---: | ---: |
+| 入門 | 33～35 | 3.10 秒 | ×1 |
+| 簡單 | 44～46 | 2.60 秒 | ×1.25 |
+| 中級 | 54～57 | 2.15 秒 | ×1.6 |
+| 困難 | 64～68 | 1.74 秒 | ×2 |
+| 地獄 | 74～78 | 1.38 秒 | ×2.5 |
+
 ## 離線遊玩
 
 - **電腦**　請把 ZIP 完整解壓縮，再用 Chrome 或 Edge 開啟 `Pien.html`。請將 `Pien-files` 保留在同一個資料夾。
 - **Android**　適用於 Android 8 以上。APK 為使用開發測試憑證簽署的試玩版，解除安裝會清除本機紀錄。
 
-[查看版本與下載檔](https://github.com/vecear/Pien-play/releases/tag/v1.0.0-preview.1)
+[查看版本與下載檔](https://github.com/vecear/Pien-play/releases/tag/v1.1.0-preview.1)
