@@ -1,14 +1,14 @@
-# Pien 2.8 試玩版
+# Pien 2.8.1 試玩版
 
-[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.0-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.0-preview.1/Pien.apk)
+[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.1-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.1-preview.1/Pien.apk)
 
-電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.7 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
+電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
 
 網頁與下載版各自保存進度。公開網站沒有架設多人排行榜，個人資料與進度預設保留在本機。
 
 ## 開始跟練
 
-曲名旁的組數代表譜面裡有幾次獨立收放。每組只有一次收縮和一次放鬆，兩者各有一個聲音提示。放鬆時中央顯示藍色「鬆」。2.8 版只重排地獄級。入門到困難都沿用原譜，所有歌曲的速度與曲長不變。
+曲名旁的組數代表譜面裡有幾次獨立收放。每組只有一次收縮和一次放鬆，兩者各有一個聲音提示。放鬆時中央顯示藍色「鬆」。選擇「橫向滑行」時，音軌橫跨整個螢幕，音符從右側進入，請看中央的判定圈跟拍。
 
 | 難度 | 全曲收放組數 | 高潮 10 秒組數 | 積分倍率 |
 | --- | ---: | ---: | ---: |
