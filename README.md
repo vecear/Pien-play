@@ -1,10 +1,10 @@
-# Pien 2.8.7 試玩版
+# Pien 2.8.8 試玩版
 
-[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.7-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.7-preview.1/Pien.apk)
+[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.8-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.8-preview.1/Pien.apk)
 
-電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8.6 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
+電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8.7 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
 
-網頁與下載版各自保存進度。公開網站沒有架設多人排行榜，個人資料與進度預設保留在本機。
+遊戲只在目前的瀏覽器或 App 儲存進度。積分、等級、收藏與跟練設定不會上傳，也不會跨裝置同步。Android 版遊玩時不需要網路權限。
 
 ## 開始跟練
 
