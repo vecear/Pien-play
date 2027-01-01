@@ -1,8 +1,8 @@
-# Pien 2.8.5 試玩版
+# Pien 2.8.6 試玩版
 
-[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.5-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.5-preview.1/Pien.apk)
+[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.6-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.6-preview.1/Pien.apk)
 
-電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8.4 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
+電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8.5 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。
 
 網頁與下載版各自保存進度。公開網站沒有架設多人排行榜，個人資料與進度預設保留在本機。
 
@@ -10,7 +10,7 @@
 
 曲名旁的組數代表譜面裡有幾次獨立收放。每組只有一次收縮和一次放鬆，兩者各有一個聲音提示。放鬆時判定圈會顯示藍色「鬆」。「垂直落拍」的音符從頂端落下，抵達底部判定圈時再跟拍。「橫向滑行」從右緣進場，在左側判定。「同心光環」的判定圈在中央。
 
-「同心光環」的圈內顯示現在的動作，正上方預告下一拍。「點放」配金色虛線圈，代表快提。「維持」會標出秒數，紫色色帶代表穩提，綠色代表長提。色帶內緣到達判定圈時開始，外緣到達時放鬆。畫面最上方仍可從左到右預看 4 個動作，2 秒和 3 秒長提分別顯示兩格和三格。調整持續上限後，預覽也會跟著更新。
+「同心光環」左右兩個亮點代表同一拍。金色圓點是快提，提起後隨即放鬆。紫色空心圓是穩提，綠色菱形是長提。音符抵達判定圈時開始，尾端抵達時放鬆。圈內顯示當下的動作，上方由左到右預告 4 個動作。箭頭指向下一拍，標明「點放」或「維持」及秒數。2 秒和 3 秒長提分別顯示兩格和三格，預覽會配合持續上限調整。
 
 | 難度 | 全曲收放組數 | 高潮 10 秒組數 | 積分倍率 |
 | --- | ---: | ---: | ---: |
