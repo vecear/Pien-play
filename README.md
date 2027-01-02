@@ -1,12 +1,12 @@
-# Pien 2.9.1 試玩版
+# Pien 2.9.2 試玩版
 
-[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.9.1-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.9.1-preview.1/Pien.apk)
+[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.9.2-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.9.2-preview.1/Pien.apk)
 
-電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.9.0 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。請等結算畫面顯示「已記錄在本機」再關閉遊戲。
+電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.9.1 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。請等結算畫面顯示「已記錄在本機」再關閉遊戲。
 
 遊戲只在目前的瀏覽器或 App 儲存進度。積分、等級、收藏與跟練設定不會上傳，也不會跨裝置同步。Android 版遊玩時不需要網路權限。
 
-地獄級高潮時，長提音尾改用縮放顯示，背景光束與粒子重複使用預先畫好的素材。畫面若短暫卡住，下一幀會按音樂播放位置更新。40 首曲子的音樂、曲長、200 份譜面與計分方式都維持原樣。
+Android 完整動畫改為獨立繪製，橫向滑行直接沿水平方向移動。音符與判定繼續跟著音樂時間更新。若裝置負載過高，會先調整背景解析度，必要時將背景更新率調回每秒 30 張。40 首歌的音檔、曲長、200 份譜面與計分維持不變。
 
 ## 音樂旅程
 
@@ -16,7 +16,7 @@
 
 曲庫裡的書籤可預選一首歌，結算後也能挑一首「留到下次」。下次打開遊戲會選好這首，等你按「開始遊戲」才播放。播完會清除預選，中途離開會保留。愛心收藏與書籤分開儲存。
 
-40 首各有專屬的高潮圖案、律動和轉場音效。2.9.1 沿用 2.8.8 的音樂、曲長、譜面、跟練提示和計分方式。
+40 首各有專屬的高潮圖案、律動和轉場音效。2.9.2 沿用 2.8.8 的音樂、曲長、譜面、跟練提示和計分方式。
 
 ## 開始跟練
 
