@@ -1,10 +1,20 @@
-# Pien 2.8.8 試玩版（第二版）
+# Pien 2.9.0 試玩版
 
-[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.8.8-preview.2/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.8.8-preview.2/Pien.apk)
+[線上遊玩](https://vecear.github.io/Pien-play/)　·　[電腦版 ZIP](https://github.com/vecear/Pien-play/releases/download/v2.9.0-preview.1/Pien-Windows.zip)　·　[Android APK](https://github.com/vecear/Pien-play/releases/download/v2.9.0-preview.1/Pien.apk)
 
-電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8.7 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。請等結算畫面顯示「已記錄在本機」再關閉遊戲。
+電腦版請先完整解壓縮，將 Pien-files 和 Pien.html 保留在同一個資料夾，雙擊 Pien.html 用 Chrome 或 Edge 開啟。Android 8 以上可安裝試玩版 APK，使用與 2.8.8 相同的開發測試憑證。更新時直接覆蓋安裝，解除安裝會清除紀錄。請等結算畫面顯示「已記錄在本機」再關閉遊戲。
 
 遊戲只在目前的瀏覽器或 App 儲存進度。積分、等級、收藏與跟練設定不會上傳，也不會跨裝置同步。Android 版遊玩時不需要網路權限。
+
+## 音樂旅程
+
+在「音樂旅程」挑一條路線，按「開始探索」。該路線的 5 首歌會排到曲庫最前面，仍可自由選擇全部 40 首與五種難度。播完整首就能收下封面，舊版的單曲積分也會算入收藏。每條路線有兩張各收錄 3 首的唱片，共用的那首歌只要完成一次。
+
+集滿其中一張會解鎖該路線的場景，兩張都集滿再解鎖光效。到「音樂旅程」點已解鎖的獎勵，就能把不同路線的場景和光效搭配使用。按「還原舞台」會回到各曲原本的背景和演出。若偏好較少的光影變化，可在設定選「柔和光效」或「靜態背景」。
+
+曲庫裡的書籤可預選一首歌，結算後也能挑一首「留到下次」。下次打開遊戲會選好這首，等你按「開始遊戲」才播放。播完會清除預選，中途離開會保留。愛心收藏與書籤分開儲存。
+
+40 首各有專屬的高潮圖案、律動和轉場音效。2.9.0 沿用 2.8.8 的音樂、曲長、譜面、跟練提示和計分方式。
 
 ## 開始跟練
 
